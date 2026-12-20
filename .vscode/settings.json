@@ -1,3 +1,24 @@
 {
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dck0f6rtqb8s73ffvt00-a.virginia-postgres.render.com",
+            "name": "render_postgres_sql",
+            "driver": "PostgreSQL",
+            "connectString": "postgresql://atlas_user:ZV93TWN4VHB0vvcvytk8F7nnhHgN5nyn@dpg-dck0f6rtqb8s73ffvt00-a.virginia-postgres.render.com:5432/atlas_ai_t8hd?sslmode=require",
+            "ssl": {
+                "rejectUnauthorized": false,
+                "servername": "dpg-dck0f6rtqb8s73ffvt00-a.virginia-postgres.render.com"
+            },
+            "database": "atlas_ai_t8hd",
+            "username": "atlas_user"
+        }
+    ]
 }
